@@ -290,7 +290,7 @@ About START -->
 			<div class="col-lg-6 col-xl-5">
 				<div class="position-relative mb-5 mb-lg-0">
 					<!-- Image -->
-					<img src="assets/images/about/19.html" class="rounded" alt="">
+					<img src="assets/images/products/home-about.jpg" class="rounded" alt="">
 
 					<!-- Decoration -->
 					<div class="bg-body rounded-pill d-flex align-items-center gap-3 position-absolute top-0 start-0 p-2 m-4">

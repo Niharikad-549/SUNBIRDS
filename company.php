@@ -170,14 +170,14 @@ Main Banner START -->
 								</svg>
 							</figure>
 
-							<img src="assets/images/about/17.html" class="rounded-4" alt="">
+							<img src="assets/images/products/about1.jpg" class="rounded-4" alt="">
 						</div>
 
 					</div>
 					<div class="col-6 position-relative">
 						<!-- Video image -->
 						<div class="card card-body overflow-hidden p-0 mb-4 mb-sm-7">
-							<img src="assets/images/about/18.html" class="card-img" alt="video-img">
+							<img src="assets/images/products/about2.jpg" class="card-img" alt="video-img">
 							<div class="bg-overlay bg-dark opacity-3"></div>
 							<div class="card-img-overlay d-flex p-3">
 								<!-- Video button and link -->
@@ -189,7 +189,7 @@ Main Banner START -->
 							</div>
 						</div>
 
-						<img src="assets/images/about/14.html" class="rounded-4" alt="">
+						<img src="assets/images/products/about3.jpg" class="rounded-4" alt="">
 					</div>
 				</div>
 			</div>
@@ -277,7 +277,7 @@ About START -->
 					</svg>
 				</figure>
 				<!-- Image -->
-				<img src="assets/images/about/14.html" class="rounded" alt="about-img">
+				<img src="assets/images/products/about4.jpg" class="rounded" alt="about-img">
 			</div>
 			<!-- Content -->
 			<div class="col-lg-6 ps-md-5">

@@ -380,7 +380,7 @@ Technical details START -->
 
 			<!-- Image -->
 			<div class="col-md-7 col-lg-4 mx-auto position-relative order-lg-2">
-				<img src="assets/images/products/02.html" class="px-4 z-index-1 position-relative" alt="Technical-img">
+				<img src="assets/images/products/seal.png" class="px-4 z-index-1 position-relative" alt="Technical-img">
 				<!-- SVG decoration -->
 				<figure class="position-absolute top-50 start-0 mt-n8 ms-n7 ms-xl-n3 d-none d-md-block">
 					<svg class="fill-dark" style="opacity:0.04;" width="462" height="134" viewBox="0 0 462 134" xmlns="../www.w3.org/2000/svg.html">
@@ -506,7 +506,7 @@ Steps START -->
 
 						<!-- Card footer -->
 						<div class="card-footer bg-transparent p-0">
-							<div class="iphone-x iphone-x-small rotate-335 m-auto mb-n9 me-n5 mt-4" style="background: url(assets/images/mokeup/app-placeholder3.html); background-size: 100%; width: 280px; height:430px">
+							<div class="iphone-x iphone-x-small rotate-335 m-auto mb-n9 me-n5 mt-4" style="background: url(assets/images/products/step1.jpg); background-size: 100%; width: 280px; height:430px">
 								<i></i>
 								<b style="left: 5%;"></b>
 							</div>
@@ -530,7 +530,7 @@ Steps START -->
 
 						<!-- Card footer -->
 						<div class="card-footer bg-transparent p-0">
-							<div class="iphone-x iphone-x-small m-auto mb-n9 mt-4" style="background: url(assets/images/mokeup/app-placeholder4.html); background-size: 100%; width: 280px; height:430px">
+							<div class="iphone-x iphone-x-small m-auto mb-n9 mt-4" style="background: url(assets/images/products/step2.jpg); background-size: 100%; width: 280px; height:430px">
 								<i></i>
 								<b style="left: 5%;"></b>
 							</div>
@@ -554,7 +554,7 @@ Steps START -->
 
 						<!-- Card footer -->
 						<div class="card-footer bg-transparent p-0 mb-n9 ms-n5 mt-4">
-							<div class="iphone-x iphone-x-small rotate-33 m-auto" style="background: url(assets/images/mokeup/app-placeholder.html); background-size: 100%; width: 280px; height:430px">
+							<div class="iphone-x iphone-x-small rotate-33 m-auto" style="background: url(assets/images/products/step3.jpg); background-size: 100%; width: 280px; height:430px">
 								<i></i>
 								<b style="left: 5%;"></b>
 							</div>

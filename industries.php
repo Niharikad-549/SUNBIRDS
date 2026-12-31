@@ -229,7 +229,7 @@ Feature START -->
 						<div class="card border p-4">
 							<h6>Recent Project</h6>
 							<!-- Image -->
-							<img src="assets/images/about/07.html" class="card-img mb-3" alt="card image">
+							<img src="assets/images/products/project.jpg" class="card-img mb-3" alt="card image">
 							<!-- Title -->
 							<h6>Design webflow multipurpose SaaS theme</h6>
 							<!-- List -->
@@ -437,7 +437,7 @@ Stories START -->
 				<div class="card bg-transparent">
 					<div class="row align-items-center g-4 g-lg-7">
 						<div class="col-md-6">
-							<img src="assets/images/stories/05.html" class="card-img" alt="story-image">
+							<img src="assets/images/products/story1.jpg" class="card-img" alt="story-image">
 						</div>
 						<div class="col-md-6">
 							<div class="card-body">
