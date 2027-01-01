@@ -1,6 +1,6 @@
 <!-- =======================
 Footer START -->
-<footer class="bg-dark pt-6" data-bs-theme="dark">
+<footer class="bg-dark pt-5" data-bs-theme="dark">
 	<div class="container position-relative mt-sm-5">
 
 		<!-- Footer Widgets -->
@@ -39,8 +39,8 @@ Footer START -->
 					<div class="col-md-6">
 						<h6 class="mb-2 mb-md-4">Contact Us</h6>
 						<ul class="list-group list-group-borderless">
-							<li class="d-flex mb-3"><i class="me-2 text-primary bi bi-geo-alt"></i>405, Kalpatru Plaza, Chincholi Bunder Road, Malad West, Mumbai - 400064 </li>
-							<li class="d-flex mb-3"><i class="me-2 text-primary bi bi-headset"></i>  +91 98980 37193 </li>
+							<li class="d-flex mb-3"><i class="me-2 text-primary bi bi-geo-alt"></i>A2/31, G. I. D. C. Industrial Estate, Killa Pardi, Valsad,Valsad-396125, Gujarat, India </li>
+							<li class="d-flex mb-3"><i class="me-2 text-primary bi bi-headset"></i>  +91 8045479425 </li>
 							<li class="d-flex mb-3"><i class="me-2 text-primary bi bi-envelope"></i>  sunbirdseals@gmail.com</li>
 							<li class="d-flex mb-3"><i class="me-2 text-primary bi bi-clock"></i>
 								<p class="mb-0">Mon - Sat: <strong>09:00 - 6:00</strong>
