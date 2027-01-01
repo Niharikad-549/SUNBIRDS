@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<!-- Mirrored from mizzle.webestica.com/contact-v2.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 25 Dec 2026 06:48:50 GMT -->
 <head>
 
-	<title>Mizzle - Technology and Corporate Bootstrap Theme</title>
+	<title>About Sunbird Seals | Plastic Seals Maker, Valsad</title>
 
 	<!-- Meta Tags -->
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-	<meta name="author" content="Webestica.com">
-	<meta name="description" content="Technology and Corporate Bootstrap Theme">
+	<meta name="author" content="Sunbird Seals & Plastics">
+	<meta name="description" content="Sunbird Seals & Plastics makes tamper proof plastic seals
+	in Valsad, Gujarat since 1984. See our story, factory and ISO 9001 certified quality.">
 
 	<!-- Dark mode -->
 	<script>
@@ -106,8 +106,8 @@ Main Banner START -->
 			<!-- Hero left START -->
 			<div class="col-lg-6 col-xl-5 mb-6 mb-lg-0">
 				<div class="d-flex flex-column h-100">
-					<h1 class="mb-4">Exploring the Heart of <span class="text-primary">Mizzle </span></h1>
-					<p class="mb-5 mb-xl-0">We transform ideas into solutions that exceed your expectations. Dive into our story to understand how.</p>
+					<h1 class="mb-4">Tamper Proof Plastic <span class="text-primary">Seals</span></span></h1>
+					<p class="mb-5 mb-xl-0">Pilfer proof plastic seals from Valsad, Gujarat, protecting oil, chemicals and cargo in India and overseas.</p>
 
 					<!-- Quote and location -->
 					<div class="mt-auto">
@@ -118,8 +118,8 @@ Main Banner START -->
 							<li class="list-inline-item me-0"><i class="bi bi-star-fill text-warning"></i></li>
 							<li class="list-inline-item me-0"><i class="bi bi-star-half text-warning"></i></li>
 						</ul>
-						<q class="h6 fw-semibold mb-0">Using the Mizzle theme has been a seamless journey from beginning to end!</q>
-						<p class="mb-0 mt-3 text-body-secondary"><span class="heading-color fw-normal">Dennis Barrett</span> CEO of company</p>
+						<q class="h6 fw-semibold mb-0">	A seal is small, but it should never stay silent about tampering.</q>
+						<p class="mb-0 mt-3 text-body-secondary"><span class="heading-color fw-normal">Sunbird Seals</span> Valsad, Gujarat</p>
 
 						<!-- Location -->
 						<div class="row row-cols-sm-2 mt-3">
@@ -132,7 +132,7 @@ Main Banner START -->
 										<path d="M3.09186 6.50448L7.10646 9.46247C8.25692 10.3101 9.07916 10.915 9.77305 11.3332C10.4551 11.7442 10.9602 11.941 11.4621 12.005C11.8195 12.0507 12.1813 12.0507 12.5387 12.005C13.0406 11.9409 13.5457 11.7441 14.2277 11.3331C14.9216 10.9149 15.7438 10.31 16.8942 9.46225L20.9082 6.50449C20.2273 5.38896 19.1792 4.52754 17.9256 4.082C16.9914 3.75 15.8276 3.75 13.5 3.75L10.5 3.75C8.17241 3.75 7.00861 3.75 6.07445 4.082C4.82082 4.52754 3.7727 5.38895 3.09186 6.50448Z" fill="currentColor"/>
 									</svg>
 								</figure>
-								<p class="heading-color mb-0">1421 Coburn Hollow Road Metamora, IL 61548.</p>
+								<p class="heading-color mb-0">Factory: A2/31, GIDC, Killa Pardi, Valsad</p>
 							</div>
 
 							<div class="cols">
@@ -144,7 +144,7 @@ Main Banner START -->
 										<path d="M15.5 11.1504C15.5 13.0834 13.933 14.6504 12 14.6504C10.067 14.6504 8.5 13.0834 8.5 11.1504C8.5 9.21739 10.067 7.65039 12 7.65039C13.933 7.65039 15.5 9.21739 15.5 11.1504Z" fill="currentColor"/>
 									</svg>
 								</figure>
-								<a href="#" class="heading-color text-primary-hover text-decoration-underline mb-0">example@gmail.com</a>
+								<a href="mailto:sunbirdseals@gmail.com" class="heading-color text-primary-hover text-decoration-underline mb-0">sunbirdseals@gmail.com</a>
 							</div>
 						</div>
 					</div>
@@ -211,10 +211,10 @@ Counter START -->
 			<div class="col">
 				<div class="bg-light border text-center rounded p-4">
 					<div class="d-flex justify-content-center">
-						<h4 class="purecounter mb-0" data-purecounter-start="0" data-purecounter-end="600"	data-purecounter-delay="300">0</h4>
+						<h4 class="purecounter mb-0" data-purecounter-start="0" data-purecounter-end="600"	data-purecounter-delay="300">43</h4>
 						<span class="h4 text-primary mb-0">+</span>
 					</div>
-					<p class="text-center heading-color mb-0">Happy Customers</p>
+					<p class="text-center heading-color mb-0">Years Making Seals</p>
 				</div>
 			</div>
 
@@ -222,10 +222,10 @@ Counter START -->
 			<div class="col">
 				<div class="bg-light border text-center rounded p-4">
 					<div class="d-flex justify-content-center">
-						<h4 class="purecounter mb-0" data-purecounter-start="0" data-purecounter-end="200"	data-purecounter-delay="300">0</h4>
-						<span class="h4 text-primary mb-0">+</span>
+						<h4 class="purecounter mb-0" data-purecounter-start="0" data-purecounter-end="200"	data-purecounter-delay="300">17</h4>
+						<span class="h4 text-primary mb-0"></span>
 					</div>
-					<p class="text-center heading-color mb-0">Acquired Users</p>
+					<p class="text-center heading-color mb-0">Plastic Seal Models</p>
 				</div>
 			</div>
 
@@ -233,10 +233,10 @@ Counter START -->
 			<div class="col">
 				<div class="bg-light border text-center rounded p-4">
 					<div class="d-flex justify-content-center">
-						<h4 class="purecounter mb-0" data-purecounter-start="0" data-purecounter-end="10"	data-purecounter-delay="300">0</h4>
-						<span class="h4 text-primary mb-0">K+</span>
+						<h4 class="purecounter mb-0" data-purecounter-start="0" data-purecounter-end="10"	data-purecounter-delay="300">18</h4>
+						<span class="h4 text-primary mb-0"></span>
 					</div>
-					<p class="text-center heading-color mb-0">Positive User Reviews</p>
+					<p class="text-center heading-color mb-0">Seal Applications</p>
 				</div>
 			</div>
 
@@ -244,10 +244,10 @@ Counter START -->
 			<div class="col">
 				<div class="bg-light border text-center rounded p-4">
 					<div class="d-flex justify-content-center">
-						<h4 class="purecounter mb-0" data-purecounter-start="0" data-purecounter-end="25"	data-purecounter-delay="300">0</h4>
-						<span class="h4 text-primary mb-0">+</span>
+						<h4 class="purecounter mb-0" data-purecounter-start="0" data-purecounter-end="25"	data-purecounter-delay="300">6</h4>
+						<span class="h4 text-primary mb-0"></span>
 					</div>
-					<p class="text-center heading-color mb-0">Completed Projects</p>
+					<p class="text-center heading-color mb-0">Digit Seal Numbering</p>
 				</div>
 			</div>
 		</div>
@@ -281,34 +281,34 @@ About START -->
 			</div>
 			<!-- Content -->
 			<div class="col-lg-6 ps-md-5">
-				<h2 class="mb-4">Boost your business efficiency with Mizzle.</h2>
-				<p class="mb-0">Elevate your online presence and embark on a journey to digital excellence with our meticulously designed digital agency theme.</p>
+				<h2 class="mb-4">How Our Fight Against Pilferage Began</h2>
+				<p class="mb-0">In the early 1980s, adulterated edible oil was harming lives. Sunbird was born to stop it with a tamper proof seal that is hard to copy.</p>
 
 				<hr class="my-4">
-				<p>At the heart of our theme is a commitment to providing a robust and versatile platform that accommodates the diverse needs of digital agencies.</p>
+				<p>Our pilfer proof plastic seals soon won over edible oil makers, then petrol, diesel and chemical companies, in India and also overseas.</p>
 
 				<!-- List -->
 				<div class="row row-cols-1 row-cols-sm-2">
 					<div class="col">
 						<ul class="list-group list-group-borderless mb-0">
-							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Strategic Call-to-Actions</li>
-							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Content-Rich Sections</li>
-							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Social Media Integration</li>
-							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Easy-to-Use Contact Forms</li>
+							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Non-Repeat Serial Numbers</li>
+							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Custom Logo and Name</li>
+							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Registered Seal Designs</li>
+							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>ISO 9001 Certified Facility</li>
 						</ul>
 					</div>
 					<div class="col">
 						<ul class="list-group list-group-borderless mb-0">
-							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Performance Analytics</li>
-							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Fast Loading Speed</li>
-							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Tested on Major Browsers</li>
+							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Pull & Fasten Seals</li>
+							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Hand-Lock Seal Options</li>
+							<li class="list-group-item d-flex"><i class="bi bi-patch-check-fill text-primary me-2"></i>Available in Many Colours</li>
 						</ul>
 					</div>
 				</div>
 
 				<!-- Button -->
 				<div class="text-center d-inline-block bg-dark rounded px-5 py-3 mt-4 mt-lg-5">
-					<span class="text-white">Work with us?</span> <a class="ms-2" href="contact-v2.html">Contact us now<span class="bi-chevron-right small ms-1"></span></a>
+					<span class="text-white">Need custom seals?</span> <a class="ms-2" href="contact.php">Get a Quote<span class="bi-chevron-right small ms-1"></span></a>
 				</div>
 			</div>
 		</div> <!-- Row END -->
@@ -334,8 +334,8 @@ Content and value START -->
 									<path d="M15 16.75H9M14.25 11.75V11.75C14.6642 11.75 15 12.0858 15 12.5V12.5C15 12.9142 14.6642 13.25 14.25 13.25V13.25C13.8358 13.25 13.5 12.9142 13.5 12.5V12.5C13.5 12.0858 13.8358 11.75 14.25 11.75ZM9.75 11.75V11.75C10.1642 11.75 10.5 12.0858 10.5 12.5V12.5C10.5 12.9142 10.1642 13.25 9.75 13.25V13.25C9.33579 13.25 9 12.9142 9 12.5V12.5C9 12.0858 9.33579 11.75 9.75 11.75Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 								</svg>
 							</figure>
-							<h6>Innovation-driven</h6>
-							<p class="mb-0">Elevate your digital presence with our innovation-driven approach</p>
+							<h6>Precision-Moulding</h6>
+							<p class="mb-0">Plastic seals precisely moulded to our own registered designs.</p>
 						</div>
 
 						<div class="card card-body bg-light p-4 mt-5">
@@ -347,8 +347,8 @@ Content and value START -->
 									<path d="M10.5 11.5L12 14L13.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 								</svg>
 							</figure>
-							<h6>Transparent approach</h6>
-							<p class="mb-0">At our digital agency, transparency isn't just a buzzword</p>
+							<h6>Logo Printing</h6>
+							<p class="mb-0">Your company name and logo printed on every seal.</p>
 						</div>
 					</div>
 		
@@ -362,8 +362,8 @@ Content and value START -->
 									<path fill-rule="evenodd" clip-rule="evenodd" d="M9.25035 5C9.25035 3.48122 10.4816 2.25 12.0003 2.25C13.5191 2.25 14.7503 3.48122 14.7503 5C14.7503 6.25878 13.9046 7.32002 12.7503 7.64648V8.24568L19.3266 10.8794C20.1324 11.2021 20.5353 11.3635 20.594 11.6181C20.6121 11.6967 20.611 11.7785 20.5907 11.8565C20.5248 12.1094 20.1176 12.2594 19.3031 12.5594L12.3115 15.1351C12.1748 15.1854 12.1065 15.2106 12.0356 15.2156C12.0121 15.2172 11.9886 15.2172 11.9651 15.2156C11.8942 15.2106 11.8259 15.1854 11.6892 15.1351L4.6976 12.5594C3.88311 12.2594 3.47586 12.1094 3.41002 11.8565C3.38969 11.7785 3.38855 11.6967 3.40668 11.6181C3.46543 11.3635 3.86832 11.2021 4.6741 10.8794L11.2503 8.24568V7.64648C10.0961 7.32002 9.25035 6.25878 9.25035 5Z" fill="currentColor"/>
 								</svg>
 							</figure>
-							<h6>Accessible technology</h6>
-							<p class="mb-0">Celebrate Inclusivity with Accessible Technology.</p>
+							<h6>Serial Numbering</h6>
+							<p class="mb-0">Each seal carries its own number, so tracking stays easy</p>
 						</div>
 
 						<div class="card card-body bg-light p-4 mt-5">
@@ -374,8 +374,8 @@ Content and value START -->
 									<path d="M14.5 19.25C14.5 20.6307 13.3807 21.75 12 21.75C10.6193 21.75 9.5 20.6307 9.5 19.25C9.5 17.8693 10.6193 16.75 12 16.75C13.3807 16.75 14.5 17.8693 14.5 19.25Z" fill="currentColor"/>
 								</svg>
 							</figure>
-							<h6>Collaborative teamwork</h6>
-							<p class="mb-0"> We believe that the best results are born from the synergy of diverse</p>
+							<h6>Quality Check	</h6>
+							<p class="mb-0"> We check that each batch of seals is fit to use before it is sent out</p>
 						</div>
 					</div>
 				</div>
@@ -383,13 +383,14 @@ Content and value START -->
 
 			<!-- Content -->
 			<div class="col-lg-6 ps-xl-7">
-				<h2 class="mb-4">Know About Mizzle</h2>
-				<p>At Mizzle, we're not just in the business of digital solutions; we're in the business of crafting digital success stories. Founded on a passion for innovation and a commitment to excellence, we've been at the forefront of the digital landscape, helping businesses like yours thrive in the digital age.</p>
-				<p>Our story begins with a vision – a vision to transform the digital experience for businesses of all sizes. Over the years, we've evolved from a small startup to a dynamic digital agency with a global footprint.</p>
-				<p class="mb-4">To empower businesses to achieve their digital goals. We believe that the digital realm offers boundless opportunities for growth and connection, and we're here to guide you through this transformative journey.</p>
+				<h2 class="mb-4">Our Valsad Factory</h2>
+				<p>Our plastic seal manufacturing plant is located at GIDC Industrial Estate, Killa Pardi, in Valsad, Gujarat.
+				Moulding, logo printing, numbering and packing are done here, so we can keep a close watch on every single order and supply tamper proof seals that our customers can rely on for their goods.</p>
+				<p>We make pull and fasten seals, drum seals and meter seals in many colours and sizes. They are used by oil, chemical, dairy, courier and airline companies to protect goods in transit, in India and also overseas.</p>
+				<p class="mb-4">Need a seal with your own logo or number series? Tell us where you will use it, along with the size and quantity you need, and our team will help you choose the right pilfer proof plastic seal for your goods.</p>
 				<!-- Button -->
-				<a class="btn btn-dark me-3 mb-0" href="services.html">Explore services!</a>
-				<a class="icon-link icon-link-hover" href="contact-v2.html">Request a quote<i class="bi bi-arrow-right"></i> </a>
+				<a class="btn btn-dark me-3 mb-0" href="pull-and-fasten-plastic-seals.php">View Our Seals</a>
+				<a class="icon-link icon-link-hover" href="contact.php">Get a Quote<i class="bi bi-arrow-right"></i> </a>
 				
 			</div>
 		</div> <!-- Row END -->
@@ -413,8 +414,8 @@ Content and value END -->
 							<path d="M15 16.75H9M14.25 11.75V11.75C14.6642 11.75 15 12.0858 15 12.5V12.5C15 12.9142 14.6642 13.25 14.25 13.25V13.25C13.8358 13.25 13.5 12.9142 13.5 12.5V12.5C13.5 12.0858 13.8358 11.75 14.25 11.75ZM9.75 11.75V11.75C10.1642 11.75 10.5 12.0858 10.5 12.5V12.5C10.5 12.9142 10.1642 13.25 9.75 13.25V13.25C9.33579 13.25 9 12.9142 9 12.5V12.5C9 12.0858 9.33579 11.75 9.75 11.75Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 						</svg>
 					</figure>
-					<h6>Innovation-driven</h6>
-					<p class="mb-0">Elevate your digital presence with our innovation-driven approach</p>
+					<h6>ISO 9001 Certified</h6>
+					<p class="mb-0">Made in an ISO 9001 certified facility with steady quality checks</p>
 				</div>
 			</div>
 
@@ -429,8 +430,8 @@ Content and value END -->
 							<path d="M10.5 11.5L12 14L13.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 						</svg>
 					</figure>
-					<h6>Transparent approach</h6>
-					<p class="mb-0">At our digital agency, transparency isn't just a buzzword</p>
+					<h6>Trusted Memberships</h6>
+					<p class="mb-0">AIPMA member with NSIC and CRISIL SME credentials in India</p>
 				</div>
 			</div>
 
@@ -444,8 +445,8 @@ Content and value END -->
 							<path fill-rule="evenodd" clip-rule="evenodd" d="M9.25035 5C9.25035 3.48122 10.4816 2.25 12.0003 2.25C13.5191 2.25 14.7503 3.48122 14.7503 5C14.7503 6.25878 13.9046 7.32002 12.7503 7.64648V8.24568L19.3266 10.8794C20.1324 11.2021 20.5353 11.3635 20.594 11.6181C20.6121 11.6967 20.611 11.7785 20.5907 11.8565C20.5248 12.1094 20.1176 12.2594 19.3031 12.5594L12.3115 15.1351C12.1748 15.1854 12.1065 15.2106 12.0356 15.2156C12.0121 15.2172 11.9886 15.2172 11.9651 15.2156C11.8942 15.2106 11.8259 15.1854 11.6892 15.1351L4.6976 12.5594C3.88311 12.2594 3.47586 12.1094 3.41002 11.8565C3.38969 11.7785 3.38855 11.6967 3.40668 11.6181C3.46543 11.3635 3.86832 11.2021 4.6741 10.8794L11.2503 8.24568V7.64648C10.0961 7.32002 9.25035 6.25878 9.25035 5Z" fill="currentColor"/>
 						</svg>
 					</figure>
-					<h6>Accessible technology</h6>
-					<p class="mb-0">Celebrate Inclusivity with Accessible Technology.</p>
+					<h6>Our Registered Designs</h6>
+					<p class="mb-0">Seal shapes protected under our design numbers.</p>
 				</div>
 			</div>
 
@@ -459,8 +460,8 @@ Content and value END -->
 							<path d="M14.5 19.25C14.5 20.6307 13.3807 21.75 12 21.75C10.6193 21.75 9.5 20.6307 9.5 19.25C9.5 17.8693 10.6193 16.75 12 16.75C13.3807 16.75 14.5 17.8693 14.5 19.25Z" fill="currentColor"/>
 						</svg>
 					</figure>
-					<h6>Collaborative teamwork</h6>
-					<p class="mb-0">We believe that the best results are born from the synergy of diverse</p>
+					<h6>Quick Hand Lock Seals</h6>
+					<p class="mb-0">Many of our seals lock by hand, so your team needs no sealing pliers.</p>
 				</div>
 			</div>
 		</div>
@@ -470,7 +471,7 @@ Content and value END -->
 
 <!-- =======================
 CTA START -->
-<section class="position-relative z-index-2 pt-0">
+<section class="position-relative z-index-2 pt-0 pb-5">
 	<div class="container position-relative">
 		<div class="bg-dark rounded position-relative overflow-hidden p-4 p-sm-7">
 			<!-- SVG decoration -->
@@ -511,8 +512,8 @@ CTA START -->
 				<!-- Title and inputs -->
 				<div class="col-lg-10 col-xl-7 mx-auto text-center">
 					<!-- Title -->
-					<h3 class="text-white mb-3">Don't miss out - millions have joined Mizzle!</h3>
-					<p class="text-white opacity-8">Join the Mizzle revolution today and be part of the millions who've already embraced a brighter future!</p>
+					<h3 class="text-white mb-3">Need Seals With Your Logo? Talk to Us Today</h3>
+					<p class="text-white opacity-8">Share your seal type, size and quantity, and our team will help you pick the right tamper proof seal.</p>
 					<!-- Search -->
 					<form class="col-md-10 bg-white bg-opacity-10 rounded-2 mx-auto p-2 mb-5">
 						<div class="input-group">
@@ -533,35 +534,7 @@ CTA START -->
 							"1200": {"slidesPerView": 4}
 						}}'>
 
-						<!-- Slider items -->
-						<div class="swiper-wrapper align-items-center">
-							<!-- Image -->
-							<div class="swiper-slide">
-								<img src="assets/images/client/05.svg" class="grayscale px-sm-3 ps-0" alt="client-img">
-							</div>
-							<!-- Image -->
-							<div class="swiper-slide">
-								<img src="assets/images/client/04.svg" class="grayscale px-sm-3 ps-0" alt="client-img">
-							</div>
-							<!-- Image -->
-							<div class="swiper-slide">
-								<img src="assets/images/client/01.svg" class="grayscale px-sm-3" alt="client-img">
-							</div>
-							<!-- Image -->
-							<div class="swiper-slide">
-								<img src="assets/images/client/02.svg" class="grayscale px-sm-3" alt="client-img">
-							</div>
-							<!-- Image -->
-							<div class="swiper-slide">
-								<img src="assets/images/client/03.svg" class="grayscale px-sm-3" alt="client-img">
-							</div>
-							<!-- Image -->
-							<div class="swiper-slide">
-								<img src="assets/images/client/06.html" class="grayscale px-sm-3" alt="client-img">
-							</div>
-						</div>
-					</div>
-					<!-- Client-Slider END -->
+						
 				</div>
 			</div> <!-- Row END -->
 		</div>
