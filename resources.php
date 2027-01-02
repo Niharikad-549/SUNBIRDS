@@ -100,7 +100,7 @@
 
 <!-- =======================
 Main Banner START -->
-<section class="position-relative pt-md-8 pb-0">
+<section class="position-relative pt-7 pt-md-8 pb-6 mb-5" style="background:url(assets/images/product-banner.png) no-repeat; background-size:cover; background-position:right center;">
 	<div class="container position-relative z-index-1 pt-4 pt-md-0">
 		<div class="row g-4 g-xxl-5">
 			<div class="col-lg-8 col-xl-6">

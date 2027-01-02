@@ -82,7 +82,7 @@ Footer START -->
 			</a>
 
 			<!-- Copyright link-->
-			<div class="text-body mt-3 mt-md-0"> Copyrights ©2026 Sunbird Seals & Plastics Pvt. Ltd. All Rights Reserved. <a href="../www.webestica.com/index.html" class="text-body text-primary-hover">Webestica</a>. </div>
+			<div class="text-body mt-3 mt-md-0"> Copyrights ©2026 Sunbird Seals &amp; Plastics Pvt. Ltd. All Rights Reserved. </div>
 			<!-- Copyright link-->
 		</div>
 	</div>

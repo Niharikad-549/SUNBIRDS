@@ -313,7 +313,7 @@ Our work END -->
 
 <!-- =======================
 Office location START -->
-<section class="bg-parallax position-relative" style="background:url(assets/images/bg/03.html) no-repeat; background-size:cover; background-position:center;">
+<section class="bg-parallax position-relative" style="background:url(assets/images/product-banner.png) no-repeat; background-size:cover; background-position:center;">
 	<div class="container">
 		<div class="row g-4 g-md-6 text-start justify-content-end">
 			<!-- Location card -->

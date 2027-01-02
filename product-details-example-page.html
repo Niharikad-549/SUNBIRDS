@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Demo Structure - Security Seals</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .swatch-ring {
+            box-shadow: 0 0 0 2px #fff, 0 0 0 4px #1d4ed8;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased pb-20 md:pb-10">
+
+    <!-- Top White Sticky Header -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <span
+                    class="bg-blue-700 text-white text-xs font-bold px-2.5 py-1 rounded uppercase tracking-wider">Template</span>
+                <h1 class="text-lg sm:text-xl font-bold text-slate-900">Product Demo Structure</h1>
+            </div>
+            <!-- Demo Switcher -->
+            <div class="flex items-center gap-2 overflow-x-auto">
+                <span class="text-xs font-medium text-slate-500 hidden sm:inline">Preview Model:</span>
+                <div id="topSwitcher" class="flex gap-1.5"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 space-y-8">
+
+        <!-- Breadcrumb -->
+        <nav class="text-xs sm:text-sm text-slate-500 flex items-center gap-2">
+            <a href="#" onclick="event.preventDefault(); showToast('Home directory');"
+                class="hover:text-blue-700">Home</a>
+            <span>/</span>
+            <a href="#" onclick="event.preventDefault(); showToast('Security Seals catalog');"
+                class="hover:text-blue-700">Security Seals</a>
+            <span>/</span>
+            <span id="breadcrumbProduct" class="text-slate-900 font-medium truncate"></span>
+        </nav>
+
+        <!-- TOP 2-COLUMN HERO CARD -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+
+                <!-- LEFT: Image + Thumbnails -->
+                <div class="md:col-span-5 space-y-4">
+                    <div
+                        class="aspect-square w-full bg-slate-100 rounded-xl border border-slate-200 flex items-center justify-center p-6 overflow-hidden relative">
+                        <span id="sealBadge"
+                            class="absolute top-3 left-3 bg-slate-900 text-white text-[11px] font-semibold px-2.5 py-1 rounded-md"></span>
+                        <!-- Clean Placeholder SVG illustration matching the seal type -->
+                        <div id="mainImageBox" class="w-full h-full flex items-center justify-center"></div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-3" id="thumbnailRow"></div>
+                    <p class="text-xs text-center text-slate-400">Click a view above or choose a color swatch to update
+                        preview.</p>
+                </div>
+
+                <!-- RIGHT: Product Details -->
+                <div class="md:col-span-7 flex flex-col justify-between space-y-5">
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-2">
+                            <span
+                                class="text-xs font-semibold uppercase tracking-wider text-blue-700 bg-blue-50 px-2.5 py-1 rounded-full">Tamper-Evident
+                                Security Seal</span>
+                            <span
+                                class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">●
+                                In Stock / Custom Orders</span>
+                        </div>
+
+                        <h2 id="productName" class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                        </h2>
+
+                        <div class="mt-2 flex items-center gap-2 text-sm">
+                            <span class="text-slate-500 font-medium">Model Code:</span>
+                            <code id="productCode"
+                                class="bg-slate-100 border border-slate-200 px-2 py-0.5 rounded font-bold text-slate-800"></code>
+                            <button type="button" onclick="copySKU()"
+                                class="text-xs text-blue-700 hover:underline font-medium" id="copyBtn">Copy</button>
+                        </div>
+
+                        <p id="shortDesc" class="mt-4 text-slate-600 leading-relaxed"></p>
+                    </div>
+
+                    <!-- Interactive Available Colors -->
+                    <div class="pt-4 border-t border-slate-100">
+                        <div class="flex items-center justify-between mb-2.5">
+                            <span class="text-sm font-semibold text-slate-900">Available Colors:</span>
+                            <span id="selectedColorName"
+                                class="text-xs font-medium text-blue-700 bg-blue-50 px-2 py-0.5 rounded"></span>
+                        </div>
+                        <div id="colorSwatches" class="flex flex-wrap items-center gap-3"></div>
+                    </div>
+
+                    <!-- Quick Feature Highlights -->
+                    <div class="pt-4 border-t border-slate-100">
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Key Highlights</h3>
+                        <ul id="quickHighlights" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-700">
+                        </ul>
+                    </div>
+
+                    <!-- Primary CTAs -->
+                    <div class="pt-4 flex flex-col sm:flex-row gap-3">
+                        <button type="button" onclick="openQuoteModal()"
+                            class="flex-1 bg-blue-700 hover:bg-blue-800 text-white font-semibold py-3 px-6 rounded-xl shadow-sm transition text-sm">
+                            Request a Quote
+                        </button>
+                        <button type="button" onclick="showToast('Datasheet PDF link can be attached here.')"
+                            class="flex-1 bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold py-3 px-6 rounded-xl transition text-sm">
+                            Download Datasheet (PDF)
+                        </button>
+                        <button type="button" onclick="openWhatsApp()"
+                            class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3 px-5 rounded-xl transition text-sm">
+                            WhatsApp
+                        </button>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-3 pt-2 text-center">
+                        <div
+                            class="bg-slate-50 border border-slate-200 rounded-lg py-2 px-1 text-[11px] font-medium text-slate-600">
+                            Custom Logo & Barcode</div>
+                        <div
+                            class="bg-slate-50 border border-slate-200 rounded-lg py-2 px-1 text-[11px] font-medium text-slate-600">
+                            Sequential Numbering</div>
+                        <div
+                            class="bg-slate-50 border border-slate-200 rounded-lg py-2 px-1 text-[11px] font-medium text-slate-600">
+                            Bulk Supply Available</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BOTTOM FULL-WIDTH SECTION (Tabbed) -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="border-b border-slate-200 px-5 sm:px-8 flex gap-6 overflow-x-auto" id="tabButtons">
+                <button type="button" data-tab="desc"
+                    class="tab-btn py-4 text-sm font-semibold border-b-2 border-blue-700 text-blue-700 whitespace-nowrap">Full
+                    Description</button>
+                <button type="button" data-tab="specs"
+                    class="tab-btn py-4 text-sm font-semibold border-b-2 border-transparent text-slate-500 hover:text-slate-800 whitespace-nowrap">Technical
+                    Specifications</button>
+                <button type="button" data-tab="apps"
+                    class="tab-btn py-4 text-sm font-semibold border-b-2 border-transparent text-slate-500 hover:text-slate-800 whitespace-nowrap">Applications</button>
+                <button type="button" data-tab="faqs"
+                    class="tab-btn py-4 text-sm font-semibold border-b-2 border-transparent text-slate-500 hover:text-slate-800 whitespace-nowrap">FAQs</button>
+            </div>
+
+            <div class="p-5 sm:p-8">
+                <!-- Tab 1: Full Description -->
+                <div id="tab-desc" class="tab-panel space-y-4 text-slate-600 leading-relaxed max-w-4xl"></div>
+
+                <!-- Tab 2: Technical Specifications -->
+                <div id="tab-specs" class="tab-panel hidden">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-sm text-left border border-slate-200 rounded-lg overflow-hidden">
+                            <tbody id="specsTableBody" class="divide-y divide-slate-200"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tab 3: Applications -->
+                <div id="tab-apps" class="tab-panel hidden">
+                    <div id="appsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+                </div>
+
+                <!-- Tab 4: FAQs -->
+                <div id="tab-faqs" class="tab-panel hidden space-y-3 max-w-3xl"></div>
+            </div>
+        </section>
+
+        <!-- RECOMMENDED PRODUCTS BOX (3 Products) -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-8">
+            <div class="flex items-center justify-between mb-6">
+                <div>
+                    <h3 class="text-xl font-bold text-slate-900">Recommended Products</h3>
+                    <p class="text-sm text-slate-500">Click any model to load it into this exact same page structure.
+                    </p>
+                </div>
+            </div>
+            <div id="recommendedGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </section>
+
+    </main>
+
+    <!-- Sticky Mobile Quote Bar -->
+    <div
+        class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 p-3 flex items-center gap-3 z-40">
+        <div class="flex-1 min-w-0">
+            <p id="mobileBarCode" class="text-[11px] font-bold text-blue-700 truncate"></p>
+            <p id="mobileBarColor" class="text-xs text-slate-600 truncate"></p>
+        </div>
+        <button type="button" onclick="openQuoteModal()"
+            class="bg-blue-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg">Get Quote</button>
+    </div>
+
+    <!-- Pre-filled Request a Quote Modal -->
+    <div id="quoteModal" class="fixed inset-0 bg-slate-900/60 hidden items-center justify-center p-4 z-50">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl relative">
+            <button type="button" onclick="closeQuoteModal()" aria-label="Close modal"
+                class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 text-xl font-bold">&times;</button>
+            <h3 class="text-xl font-bold text-slate-900">Request a Quote</h3>
+            <p class="text-xs text-slate-500 mt-1">Product details are automatically pre-filled below.</p>
+
+            <form id="quoteForm" onsubmit="submitQuote(event)" class="mt-4 space-y-3">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Selected Product & Model</label>
+                    <input id="modalProduct" type="text" readonly
+                        class="w-full bg-slate-100 border border-slate-200 rounded-lg px-3 py-2 text-sm font-medium text-slate-800" />
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Preferred Color</label>
+                        <input id="modalColor" type="text" readonly
+                            class="w-full bg-slate-100 border border-slate-200 rounded-lg px-3 py-2 text-sm font-medium text-slate-800" />
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Quantity (Est.)</label>
+                        <input type="number" placeholder="e.g. 1000" required
+                            class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Your Name / Company</label>
+                    <input type="text" placeholder="Enter your name or company" required
+                        class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Email or Phone Number</label>
+                    <input type="text" placeholder="you@company.com / +91..." required
+                        class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+                </div>
+                <button type="submit"
+                    class="w-full bg-blue-700 hover:bg-blue-800 text-white font-semibold py-2.5 rounded-lg text-sm">
+                    Submit Inquiry
+                </button>
+            </form>
+            <div id="quoteSuccess"
+                class="hidden mt-4 p-4 bg-emerald-50 border border-emerald-200 rounded-xl text-center">
+                <p class="text-sm font-bold text-emerald-800">Inquiry Sent (Demo)</p>
+                <p class="text-xs text-emerald-700 mt-1">We received your request for this seal model.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Non-intrusive Toast Notification -->
+    <div id="toast" role="status" aria-live="polite"
+        class="fixed bottom-20 md:bottom-5 right-5 z-50 hidden bg-slate-900 text-white text-xs font-medium px-4 py-2.5 rounded-xl shadow-lg">
+        <span id="toastMessage"></span>
+    </div>
+
+    <script>
+        const products = [
+            {
+                id: 'ps360-lbc',
+                name: 'Barcoded Strap Seal',
+                model: 'MODEL PS360-LBC',
+                sku: 'PS360-LBC',
+                badge: 'Barcoded',
+                shortDesc: 'Flat polypropylene pull-tight strap seal featuring a large print flag for clear barcode scanning, sequential serial numbering, and custom logo marking.',
+                colors: [
+                    { name: 'Light Blue', hex: '#93c5fd' },
+                    { name: 'White', hex: '#f8fafc', border: true },
+                    { name: 'Yellow', hex: '#facc15' },
+                    { name: 'Peach / Pink', hex: '#e8b4a0' }
+                ],
+                highlights: [
+                    'Large flag ideal for barcodes & QR codes',
+                    'Tamper-evident single-use locking head',
+                    'Smooth strap for easy manual application',
+                    'Laser / hot-stamp sequential numbering'
+                ],
+                fullDesc: [
+                    'The Barcoded Strap Seal (Model PS360-LBC) is designed for high-visibility logistics, warehouse dispatch, and automated inventory scanning. Its wide marking flag ensures high barcode read rates without distortion.',
+                    'Once threaded through the locking chamber, the pull-tight mechanism prevents reversal without leaving clear physical signs of tampering. Typical applications include courier bags, truck doors, chemical drums, and retail tote boxes.'
+                ],
+                specs: [
+                    ['Model Code', 'PS360-LBC'],
+                    ['Seal Type', 'Pull-Tight Barcoded Strap Seal'],
+                    ['Available Colors', 'Light Blue, White, Yellow, Peach / Pink'],
+                    ['Printing Options', 'Barcode, Sequential Numbering, Company Logo / Text'],
+                    ['Material', 'Industrial-grade Polypropylene (PP) (typical)'],
+                    ['Locking Mechanism', 'Tamper-evident integrated locking insert']
+                ],
+                apps: ['Logistics & Courier', 'Warehouse Totes', 'Retail Distribution', 'Chemical Drums'],
+                faqs: [
+                    { q: 'Can we print our own company barcode format?', a: 'Yes, most standard 1D barcodes and sequential serial numbers can be laser-etched or printed on the flag.' },
+                    { q: 'Is the seal reusable?', a: 'No, it is a single-use tamper-evident seal that must be cut to remove.' }
+                ]
+            },
+            {
+                id: 'spt',
+                name: 'Smooth Pull-Tight Seal',
+                model: 'MODEL SPT',
+                sku: 'SPT',
+                badge: 'Pull-Tight',
+                shortDesc: 'Compact, flexible smooth-tail pull-tight security seal ideal for quick hand application across bags, pouches, meters, and narrow eyelets.',
+                colors: [
+                    { name: 'Red', hex: '#ef4444' },
+                    { name: 'Blue', hex: '#2563eb' },
+                    { name: 'Yellow', hex: '#facc15' }
+                ],
+                highlights: [
+                    'Slim smooth tail fits small apertures',
+                    'Fast one-handed pull-tight locking',
+                    'Clear flag for "SEALED" & serial number',
+                    'Lightweight & cost-effective for bulk use'
+                ],
+                fullDesc: [
+                    'The Smooth Pull-Tight Seal (Model SPT) offers dependable tamper evidence in a compact footprint. Its narrow, smooth tail glides easily through small zippers, cash bags, utility meters, and roll cages.',
+                    'Each unit can be customized with sequential numbering and standard marking such as "SEALED" to streamline chain-of-custody checks during transit.'
+                ],
+                specs: [
+                    ['Model Code', 'SPT'],
+                    ['Seal Type', 'Smooth Pull-Tight Seal'],
+                    ['Available Colors', 'Red, Blue, Yellow'],
+                    ['Printing Options', 'Sequential Numbering, "SEALED" Text, Custom Mark'],
+                    ['Material', 'Polypropylene (PP) (typical)'],
+                    ['Application', 'Bags, Pouches, Meters, Small Doors']
+                ],
+                apps: ['Cash & Mail Bags', 'Utility Meters', 'Airline & Catering', 'E-commerce Pouches'],
+                faqs: [
+                    { q: 'What is the main advantage of a smooth tail?', a: 'Smooth tails fit tightly through narrow zippers and small holes with less friction than wide ribbed straps.' },
+                    { q: 'Which colors are stocked?', a: 'Standard colors shown are Red, Blue, and Yellow.' }
+                ]
+            },
+            {
+                id: 'dtzip',
+                name: '16" Strap Seal with Metal Locking Insert',
+                model: 'MODEL DTZIP',
+                sku: 'DTZIP',
+                badge: 'Metal Insert',
+                shortDesc: 'Heavy-duty 16-inch ribbed strap seal reinforced with an internal metal locking insert for enhanced pull strength and resistance to heat or tampering.',
+                colors: [
+                    { name: 'Red', hex: '#ef4444' },
+                    { name: 'Green', hex: '#16a34a' },
+                    { name: 'Blue', hex: '#2563eb' },
+                    { name: 'Black', hex: '#0f172a' },
+                    { name: 'Gray', hex: '#cbd5e1' },
+                    { name: 'White', hex: '#f8fafc', border: true },
+                    { name: 'Yellow', hex: '#facc15' }
+                ],
+                highlights: [
+                    'Internal metal locking insert for extra grip',
+                    '16" ribbed strap fits large latches & drums',
+                    '7 color options for route/shift coding',
+                    'Clear sequential number & flag area'
+                ],
+                fullDesc: [
+                    'The 16" Strap Seal with Metal Locking Insert (Model DTZIP) combines a long, flexible ribbed strap with a steel-reinforced locking chamber. It is built for demanding cargo, tanker, and warehouse applications where extra tensile security is required.',
+                    'With seven available colors, teams can color-code shipments by warehouse zone, carrier, shift, or inspection status.'
+                ],
+                specs: [
+                    ['Model Code', 'DTZIP'],
+                    ['Seal Type', '16" Strap Seal with Metal Locking Insert'],
+                    ['Strap Length', '16 inches (~406 mm)'],
+                    ['Available Colors', 'Red, Green, Blue, Black, Gray, White, Yellow'],
+                    ['Locking Chamber', 'Integrated Metal Locking Insert'],
+                    ['Printing Options', '"SEALED" Text, Sequential Numbering, Custom Logo']
+                ],
+                apps: ['Tankers & Trailers', 'Cargo Containers', 'Industrial Drums', 'Shift Color-Coding'],
+                faqs: [
+                    { q: 'Why choose a metal locking insert?', a: 'Metal inserts provide stronger resistance against pulling or twisting attempts compared to all-plastic locking tabs.' },
+                    { q: 'Can we order multiple colors in one shipment?', a: 'Yes, color-coded packs can typically be quoted together based on your total MOQ.' }
+                ]
+            }
+        ];
+
+        let currentProduct = products[0];
+        let selectedColor = currentProduct.colors[0];
+        let activeView = 'Front View';
+        let toastTimer = null;
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMessage').textContent = msg;
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add('hidden'), 2400);
+        }
+
+        function renderSealVisual(product, colorHex, view = 'Front View') {
+            const isLight = ['#f8fafc', '#facc15', '#cbd5e1', '#93c5fd', '#e8b4a0'].includes(colorHex);
+            const textFill = isLight ? '#0f172a' : '#ffffff';
+            const subTextFill = isLight ? '#334155' : '#e2e8f0';
+
+            if (view === 'Lock Detail') {
+                return `
+          <svg viewBox="0 0 260 160" class="w-full max-w-[260px] drop-shadow-md">
+            <rect x="68" y="28" width="124" height="94" rx="10" fill="${colorHex}" stroke="#334155" stroke-width="2"/>
+            <circle cx="130" cy="75" r="22" fill="${product.id === 'dtzip' ? '#94a3b8' : colorHex}" stroke="#1e293b" stroke-width="2"/>
+            <path d="M121 75 L127 81 L140 68" fill="none" stroke="${product.id === 'dtzip' ? '#0f172a' : textFill}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="130" y="142" text-anchor="middle" font-size="10" font-weight="700" fill="#475569">
+              ${product.id === 'dtzip' ? 'Metal Locking Insert' : 'Tamper-Evident Locking Head'}
+            </text>
+          </svg>
+        `;
+            }
+
+            if (view === 'Dimensions') {
+                return `
+          <svg viewBox="0 0 260 160" class="w-full max-w-[260px] drop-shadow-sm">
+            <line x1="20" y1="32" x2="240" y2="32" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <line x1="20" y1="24" x2="20" y2="40" stroke="#1d4ed8" stroke-width="2"/>
+            <line x1="240" y1="24" x2="240" y2="40" stroke="#1d4ed8" stroke-width="2"/>
+            <text x="130" y="22" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">
+              ${product.id === 'dtzip' ? '16" (~406 mm)' : 'Standard Pull-Tight Profile'}
+            </text>
+            <rect x="20" y="56" width="76" height="48" rx="6" fill="${colorHex}" stroke="#334155" stroke-width="2"/>
+            <rect x="96" y="72" width="144" height="16" rx="4" fill="${colorHex}" stroke="#334155" stroke-width="2"/>
+            <text x="58" y="84" text-anchor="middle" font-size="10" font-weight="800" fill="${textFill}">${product.sku}</text>
+            <text x="130" y="138" text-anchor="middle" font-size="9.5" font-weight="600" fill="#64748b">Reference Schematic (Not to Scale)</text>
+          </svg>
+        `;
+            }
+
+            return `
+        <svg viewBox="0 0 260 160" class="w-full max-w-[260px] drop-shadow-md">
+          <rect x="20" y="55" width="76" height="50" rx="6" fill="${colorHex}" stroke="#334155" stroke-width="2"/>
+          <text x="58" y="77" text-anchor="middle" font-size="11" font-weight="800" fill="${textFill}">SEALED</text>
+          <text x="58" y="94" text-anchor="middle" font-size="9" font-weight="700" fill="${subTextFill}">0001391</text>
+          <path d="M96 80 C150 30, 235 40, 235 80 C235 120, 150 130, 96 80" fill="none" stroke="${colorHex}" stroke-width="10" stroke-linecap="round"/>
+          <path d="M96 80 C150 30, 235 40, 235 80 C235 120, 150 130, 96 80" fill="none" stroke="#334155" stroke-opacity="0.25" stroke-width="10" stroke-dasharray="${product.id === 'dtzip' ? '6 4' : '0'}"/>
+          <circle cx="96" cy="80" r="10" fill="${product.id === 'dtzip' ? '#94a3b8' : colorHex}" stroke="#334155" stroke-width="2"/>
+        </svg>
+      `;
+        }
+
+        function renderProduct(id) {
+            currentProduct = products.find(p => p.id === id) || products[0];
+            selectedColor = currentProduct.colors[0];
+            activeView = 'Front View';
+
+            // Header switcher
+            document.getElementById('topSwitcher').innerHTML = products.map(p => `
+        <button type="button" onclick="renderProduct('${p.id}')" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap ${p.id === currentProduct.id ? 'bg-blue-700 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
+          ${p.sku}
+        </button>
+      `).join('');
+
+            document.getElementById('breadcrumbProduct').textContent = `${currentProduct.name} (${currentProduct.sku})`;
+            document.getElementById('sealBadge').textContent = currentProduct.badge;
+            document.getElementById('productName').textContent = `${currentProduct.name} - ${currentProduct.model}`;
+            document.getElementById('productCode').textContent = currentProduct.sku;
+            document.getElementById('shortDesc').textContent = currentProduct.shortDesc;
+
+            updateVisuals();
+            renderSwatches();
+
+            // Quick Highlights
+            document.getElementById('quickHighlights').innerHTML = currentProduct.highlights.map(h => `
+        <li class="flex items-start gap-2">
+          <span class="text-emerald-600 font-bold mt-0.5">✓</span>
+          <span>${h}</span>
+        </li>
+      `).join('');
+
+            // Full Description
+            document.getElementById('tab-desc').innerHTML = currentProduct.fullDesc.map(p => `<p>${p}</p>`).join('');
+
+            // Specs Table
+            document.getElementById('specsTableBody').innerHTML = currentProduct.specs.map(([k, v]) => `
+        <tr class="odd:bg-slate-50 even:bg-white">
+          <th class="px-4 py-3 font-semibold text-slate-700 w-1/3 border-r border-slate-200">${k}</th>
+          <td class="px-4 py-3 text-slate-600">${v}</td>
+        </tr>
+      `).join('');
+
+            // Applications
+            document.getElementById('appsGrid').innerHTML = currentProduct.apps.map(a => `
+        <div class="border border-slate-200 rounded-xl p-4 bg-slate-50 text-center">
+          <div class="w-9 h-9 mx-auto mb-2 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center font-bold">✓</div>
+          <p class="text-sm font-semibold text-slate-800">${a}</p>
+        </div>
+      `).join('');
+
+            // FAQs
+            document.getElementById('tab-faqs').innerHTML = currentProduct.faqs.map(f => `
+        <details class="border border-slate-200 rounded-xl p-4 bg-slate-50 group">
+          <summary class="font-semibold text-sm text-slate-800 cursor-pointer list-none flex justify-between items-center">
+            ${f.q}
+            <span class="text-slate-400 group-open:rotate-45 transition text-lg leading-none">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">${f.a}</p>
+        </details>
+      `).join('');
+
+            // Recommended Products (shows all 3 models)
+            document.getElementById('recommendedGrid').innerHTML = products.map(p => `
+        <div onclick="renderProduct('${p.id}'); window.scrollTo({top: 0, behavior: 'smooth'});"
+             class="cursor-pointer rounded-xl border ${p.id === currentProduct.id ? 'border-blue-600 ring-2 ring-blue-100' : 'border-slate-200 hover:border-blue-400'} bg-white p-4 flex flex-col justify-between transition group">
+          <div>
+            <div class="aspect-[4/3] bg-slate-50 rounded-lg border border-slate-100 flex items-center justify-center p-4 mb-4">
+              ${renderSealVisual(p, p.colors[0].hex, 'Front View')}
+            </div>
+            <p class="text-[11px] font-bold text-blue-700 uppercase tracking-wider">${p.sku}</p>
+            <h4 class="text-sm font-bold text-slate-900 mt-1 group-hover:text-blue-700 transition">${p.name}</h4>
+            <div class="flex items-center gap-1.5 mt-2">
+              <span class="text-[11px] text-slate-500 mr-1">Colors:</span>
+              ${p.colors.map(c => `<span title="${c.name}" class="w-3.5 h-3.5 rounded-sm inline-block ${c.border ? 'border border-slate-300' : ''}" style="background:${c.hex}"></span>`).join('')}
+            </div>
+          </div>
+          <button type="button" class="mt-4 w-full py-2 rounded-lg text-xs font-semibold ${p.id === currentProduct.id ? 'bg-blue-50 text-blue-700' : 'bg-slate-900 text-white group-hover:bg-blue-700'} transition">
+            ${p.id === currentProduct.id ? 'Currently Viewing' : 'View Product'}
+          </button>
+        </div>
+      `).join('');
+        }
+
+        function updateVisuals() {
+            document.getElementById('mainImageBox').innerHTML = renderSealVisual(currentProduct, selectedColor.hex, activeView);
+            document.getElementById('selectedColorName').textContent = selectedColor.name;
+            document.getElementById('mobileBarCode').textContent = currentProduct.sku;
+            document.getElementById('mobileBarColor').textContent = `Color: ${selectedColor.name}`;
+
+            // 3 Thumbnails
+            const thumbs = ['Front View', 'Lock Detail', 'Dimensions'];
+            document.getElementById('thumbnailRow').innerHTML = thumbs.map(label => `
+        <button type="button" onclick="selectView('${label}')" class="rounded-lg border ${activeView === label ? 'border-blue-600 ring-1 ring-blue-200 text-blue-700 bg-blue-50' : 'border-slate-200 bg-slate-50 text-slate-600'} py-2 px-1 text-[11px] font-medium hover:border-blue-400 transition">
+          ${label}
+        </button>
+      `).join('');
+        }
+
+        function selectView(viewName) {
+            activeView = viewName;
+            updateVisuals();
+        }
+
+        function renderSwatches() {
+            document.getElementById('colorSwatches').innerHTML = currentProduct.colors.map(c => `
+        <button type="button" onclick="selectColor('${c.name}')" title="${c.name}" aria-label="Select color ${c.name}"
+          class="w-7 h-7 rounded-md transition ${c.border ? 'border border-slate-300' : ''} ${c.name === selectedColor.name ? 'swatch-ring scale-110' : 'hover:scale-105'}"
+          style="background-color: ${c.hex};">
+        </button>
+      `).join('');
+        }
+
+        function selectColor(name) {
+            selectedColor = currentProduct.colors.find(c => c.name === name) || currentProduct.colors[0];
+            updateVisuals();
+            renderSwatches();
+        }
+
+        function copySKU() {
+            const temp = document.createElement('input');
+            temp.value = currentProduct.sku;
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+                document.execCommand('copy');
+                showToast(`Copied SKU: ${currentProduct.sku}`);
+            } catch (e) {
+                showToast(`SKU: ${currentProduct.sku}`);
+            }
+            document.body.removeChild(temp);
+
+            const btn = document.getElementById('copyBtn');
+            btn.textContent = 'Copied!';
+            setTimeout(() => btn.textContent = 'Copy', 1500);
+        }
+
+        // Tabs
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.tab-btn').forEach(b => {
+                    b.classList.remove('border-blue-700', 'text-blue-700');
+                    b.classList.add('border-transparent', 'text-slate-500');
+                });
+                btn.classList.add('border-blue-700', 'text-blue-700');
+                btn.classList.remove('border-transparent', 'text-slate-500');
+
+                const target = btn.dataset.tab;
+                document.querySelectorAll('.tab-panel').forEach(panel => {
+                    panel.classList.toggle('hidden', panel.id !== `tab-${target}`);
+                });
+            });
+        });
+
+        // Modal
+        function openQuoteModal() {
+            document.getElementById('modalProduct').value = `${currentProduct.name} (${currentProduct.sku})`;
+            document.getElementById('modalColor').value = selectedColor.name;
+            document.getElementById('quoteSuccess').classList.add('hidden');
+            document.getElementById('quoteForm').classList.remove('hidden');
+            const modal = document.getElementById('quoteModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeQuoteModal() {
+            const modal = document.getElementById('quoteModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function submitQuote(e) {
+            e.preventDefault();
+            document.getElementById('quoteForm').classList.add('hidden');
+            document.getElementById('quoteSuccess').classList.remove('hidden');
+            setTimeout(() => {
+                closeQuoteModal();
+                e.target.reset();
+            }, 1800);
+        }
+
+        function openWhatsApp() {
+            const msg = encodeURIComponent(`Hi, I would like a quote for ${currentProduct.name} (${currentProduct.sku}) - Color: ${selectedColor.name}.`);
+            window.open(`https://wa.me/?text=${msg}`, '_blank');
+        }
+
+        document.getElementById('quoteModal').addEventListener('click', (e) => {
+            if (e.target.id === 'quoteModal') closeQuoteModal();
+        });
+
+        // Init
+        renderProduct(products[0].id);
+    </script>
+</body>
+
+</html>

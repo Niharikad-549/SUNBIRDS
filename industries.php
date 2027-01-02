@@ -99,7 +99,7 @@
 
 <!-- =======================
 Main Banner START -->
-<section class="py-8 py-sm-9 position-relative" style="background:url(assets/images/bg/05.html) no-repeat; background-size:cover; background-position:center;">
+<section class="py-8 py-sm-9 position-relative" style="background:url(assets/images/product-banner.png) no-repeat; background-size:cover; background-position:center;">
 	<!-- Bg overlay -->
 	<div class="bg-overlay bg-dark opacity-7"></div>
 
